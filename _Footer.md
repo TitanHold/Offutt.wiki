@@ -1,0 +1,1 @@
+**Offutt** (Alpha) · Post-Quantum Authenticated OTA System · MIT License &copy; 2026 Andrew D. Paolucci · [titanhold.ca](https://titanhold.ca) · [offutt.ca](https://offutt.ca) · [titaniumos.org](https://titaniumos.org) · [Security Policy](https://github.com/TitanHold/Offutt/blob/main/SECURITY.md)
